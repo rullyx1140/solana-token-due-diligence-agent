@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solana Token Due-Diligence Agent</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><p class="eyebrow">Long Tail · AI Agents track</p><h1>Solana Token<br>Due-Diligence Agent</h1>
+<p class="sub">Paste a Solana mint. The agent gathers CoinGecko market, pool, holder and security data plus read-only Solana RPC facts, then writes a grounded memo. No trading. Every figure traces to a source.</p></header>
+<main>
+<form id="form">
+<label>Solana mint address<input id="address" value="So11111111111111111111111111111111111111112" spellcheck="false"></label>
+<div class="row"><button type="submit">Run live agent</button><button type="button" id="sample" class="ghost">Offline sample demo</button></div>
+<p class="hint">Live mode needs <code>COINGECKO_API_KEY</code> in <code>.env</code> (hackathon Analyst key). Sample mode is a labeled fixture for UI review only.</p>
+</form>
+<section id="out" hidden>
+<div class="score"><div><span id="scoreNum">–</span><small>/100 agent score*</small></div><div><h2 id="title"></h2><p id="verdict"></p><p id="mode" class="hint"></p></div></div>
+<div id="facts" class="grid"></div>
+<h3>Why the agent scored it this way</h3><ul id="checks"></ul>
+<h3>Memo</h3><pre id="memo"></pre>
+<button id="copy" class="ghost">Copy memo</button>
+<p class="hint">*Score computed by this agent, not a CoinGecko field. Research only, not financial advice.</p>
+</section>
+<p id="error" role="alert"></p>
+</main>
+<footer>Data by CoinGecko API · Solana read-only JSON-RPC</footer>
+<script src="app.js"></script>
+</body></html>
