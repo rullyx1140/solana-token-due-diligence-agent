@@ -1,0 +1,1 @@
+{"description":"Grounded Solana token due-diligence agent powered by CoinGecko API data","engines":{"node":">=20"},"name":"solana-token-due-diligence-agent","private":true,"scripts":{"agent":"node src/cli.js","start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
